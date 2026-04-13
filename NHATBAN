@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Văn hóa Nhật Bản</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff0f5;
+}
+
+/* Banner */
+.hero {
+    background: url('https://cdn11.bigcommerce.com/s-4b0oh2xvlj/images/stencil/o…mage-manager/sakura-spring-story-1920x640-.jpg?t=1743009117') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+/* Menu */
+nav {
+    background-color: #f06292;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdce5;
+    background-color: #ec407a;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Layout dạng grid */
+.container {
+  display: grid; 
+  grid-template-rows: auto;
+  gap: 10px;
+  padding: 20px;
+}
+nb{
+    font-size: 27px;
+    color:#F9D0CD;
+    font-style:italic;
+    font-family: Playwrite;
+    font-weight:600;
+    
+}    
+nb2{
+    font-size: 17px;
+    color:#F9D0CD;
+    font-style:italic;
+    font-weight:500;
+}
+.ttn {
+    font-size:25 px;
+    color: white;
+    border: 2px solid pink;
+    border-radius: 15px;
+    background-color: #f06292;
+    padding: 20px;}
+
+/* Card */
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+ form {
+            max-width: flex;
+            margin: auto;
+            background: #fff0f5;
+            padding: 60px;
+            border-radius: 10px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px 5px 10px 15px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #1b5e20;
+        }
+
+
+/* Footer */
+footer {
+    background-color: #f48fb1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Banner -->
+<div class="hero">
+    <h1>🌸 Văn hóa Nhật Bản</h1>
+<p>Khám phá vẻ đẹp truyền thống và hiện đại</p>
+</div>
+
+<!-- Menu -->
+<nav>
+    <a href="#amthuc">Ẩm thực</a>
+    <a href="#kimono">Trang phục</a>
+    <a href="#anime">Anime</a>
+    <a href="#video">Video</a>
+</nav>
+
+<!-- Nội dung -->
+<div class="container">
+
+
+    <!-- Ẩm thực -->
+    <div class="card" id="amthuc">
+        <h2>🍣 Ẩm thực</h2>
+<p class="ttn"><nb>Ẩm thực</nb> của Nhật Bản nổi tiếng trên thế giới bởi sự tinh tế, thanh nhẹ và sự hài hòa giữa hương vị, màu sắc và cách trình bày. Người Nhật rất coi trọng sự tươi ngon của nguyên liệu nên các món ăn thường được chế biến đơn giản để giữ lại hương vị tự nhiên. Nhiều món ăn truyền thống đã trở thành biểu tượng của nền ẩm thực này như <nb2>Sushi</nb2> với cơm trộn giấm ăn cùng hải sản tươi sống, <nb2>Ramen</nb2> với nước dùng đậm đà và sợi mì dai, hay <nb2>Tempura</nb2> gồm hải sản và rau củ chiên giòn. Bên cạnh đó còn có những món quen thuộc khác như <nb2>Sashimi</nb2>, <nb2>Udon</nb2>, <nb2>Takoyaki</nb2> và <nb2>Okonomiyaki</nb2>. Không chỉ ngon miệng, các món ăn Nhật Bản còn được trình bày rất đẹp mắt, thể hiện sự khéo léo và tinh thần thẩm mỹ của người đầu bếp. Ngoài ra, người Nhật còn chú trọng yếu tố mùa trong ẩm thực, lựa chọn nguyên liệu phù hợp với từng thời điểm trong năm để đảm bảo độ tươi ngon nhất. Chính sự kết hợp giữa hương vị tinh tế, nguyên liệu sạch và nghệ thuật trình bày đã khiến ẩm thực Nhật Bản trở thành một nét văn hóa đặc sắc và được yêu thích trên khắp thế giới. </p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg">
+    </div>
+
+    <!-- Trang phục -->
+    <div class="card" id="kimono">
+        <h2>👘 Kimono</h2>
+<p class="ttn"><nb>Trang phục</nb> truyền thống Nhật Bản <nb2>(wafuku)</nb2> là một phần quan trọng trong di sản văn hóa của đất nước này, phản ánh lịch sử, thẩm mỹ và lối sống của người dân. Tiêu biểu nhất là <nb2>kimono</nb2> – được xem như “quốc phục” của Nhật Bản, thường xuất hiện trong các dịp trang trọng như lễ cưới, lễ trưởng thành hay lễ hội truyền thống  ￼. Kimono thường được làm từ lụa, có thiết kế cầu kỳ với tay áo rộng và thắt lưng obi, mỗi họa tiết đều mang ý nghĩa văn hóa riêng. Bên cạnh đó, <nb2>yukata</nb2>iên bản giản lược của kimono, được làm từ vải cotton nhẹ, thích hợp mặc vào mùa hè hoặc trong các lễ hội như pháo hoa hay Obon  ￼. Ngoài ra, Nhật Bản còn có nhiều trang phục truyền thống khác như <nb2>hakama</nb2> (quần rộng dùng trong võ thuật hoặc lễ tốt nghiệp), <nb2>haori</nb2> (áo khoác ngoài kimono) hay <nb2>uchikake</nb2> (trang phục cưới của cô dâu). Ngày nay, dù trang phục phương Tây phổ biến hơn, các loại trang phục truyền thống vẫn được người Nhật gìn giữ và sử dụng trong những dịp đặc biệt, góp phần bảo tồn bản sắc văn hóa lâu đời của quốc gia này  ￼.</p>
+        <img src="https://i.pinimg.com/474x/10/d7/87/10d78760e64beba4378c194237cd3f28.jpg">
+    </div>
+
+    <!-- Anime -->
+    <div class="card" id="anime">
+        <h2>🎬 Anime & Manga</h2>
+        <p class="ttn"><nb>Anime và manga</nb> là hai loại hình nghệ thuật giải trí tiêu biểu của Nhật Bản, có sức lan tỏa rộng rãi trên toàn thế giới. Anime là các bộ phim hoạt hình với phong cách vẽ đặc trưng, hình ảnh sinh động và nội dung đa dạng, từ hành động, phiêu lưu đến tình cảm, tâm lý, tiêu biểu như Attack on Titan hay Demon Slayer. Trong khi đó, manga là truyện tranh Nhật Bản, thường được in trắng đen, đọc từ phải sang trái và có cốt truyện phát triển sâu sắc, với những tác phẩm nổi bật như One Piece và Naruto. Hai hình thức này có mối quan hệ gắn bó chặt chẽ, khi nhiều anime được chuyển thể từ manga, góp phần đưa các câu chuyện đến gần hơn với khán giả. Không chỉ đơn thuần là giải trí, anime và manga còn phản ánh văn hóa, con người và những giá trị nhân văn của xã hội Nhật Bản, từ đó trở thành một phần quan trọng trong đời sống tinh thần của nhiều người trên thế giới.</p>
+        <img src="https://i.pinimg.com/736x/3e/60/b8/3e60b8ae972dd28e8a4b650788ce270e.jpg">
+    </div>
+
+    <!-- Video -->
+    <div class="card" id="video">
+        <h2>🎥 Video về Nhật Bản</h2>
+<iframe src="https://www.youtube.com/embed/ChxDEAN8EtY" allowfullscreen></iframe>
+    </div>
+<div class="card">
+        <form>
+        <h2>nhận voucher du lịch:</h2>
+        <label>Họ và tên</label>
+        <input type="text" placeholder="Nhập họ tên của bạn" required>
+
+        <label>Email / Thông tin liên hệ</label>
+        <input type="email" placeholder="Nhập email của bạn" required>
+
+
+
+        <button type="submit">Gửi đăng ký</button>
+    </form>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 - Tin học anime kawaii~</p>
+</footer>
+
+</body>
+</html>
